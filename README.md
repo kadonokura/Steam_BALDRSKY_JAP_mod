@@ -1,7 +1,7 @@
 # Steam_BALDRSKY_JAP_mod
 Steam版BALDRSKYの日本語化mod
 
-# Mod名（例：BaldrSky Custom Mod）
+# BALDRSKYの日本語化mod
 
 Steam版『BALDR SKY』用の日本語化Modです。
 
