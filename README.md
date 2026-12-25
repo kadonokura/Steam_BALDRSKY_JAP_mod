@@ -1,0 +1,2 @@
+# Steam_BALDRSKY_JAP_mod
+Steam版BALDRSKYの日本語化mod
